@@ -1,0 +1,1 @@
+{"parts": ["picker_0.npz", "picker_1.npz", "picker_2.npz", "picker_3.npz", "picker_4.npz"], "heads": 12, "depth": 12, "side": 504, "frame": 512, "photo": 518, "patch": 14, "mean": [0.485, 0.456, 0.406], "std": [0.229, 0.224, 0.225], "reader": 4}
